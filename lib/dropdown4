@@ -1,0 +1,30 @@
+import 'package:flutter/material.dart';
+class RadioExamplescreen extends StatefulWidget {
+  const RadioExamplescreen({super.key});
+  @override
+  State<RadioExamplescreen> createState() => _RadioExamplescreenState();
+}
+class _RadioExamplescreenState extends State<RadioExamplescreen> {
+  String ?choice;
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Radio example'),),
+      body: Column(
+        children: [
+          
+          Radio(
+            value: '1', 
+            groupValue: choice, 
+            onChanged: (String ? data){
+              choice=data;
+              setState(() {
+                
+              });
+            }
+            )
+
+      ],),
+    );
+  }
+}
